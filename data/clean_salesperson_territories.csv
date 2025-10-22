@@ -1,0 +1,244 @@
+salesperson_id,first_name,last_name,territory
+1,Erica,Alvarado,New Caledonia
+1,Erica,Alvarado,Bahamas
+1,Erica,Alvarado,Guam
+2,Alexander,Liu,Panama
+2,Alexander,Liu,Grenada
+2,Alexander,Liu,Christmas Island
+3,Jeffery,Nash,Qatar
+3,Jeffery,Nash,Armenia
+3,Jeffery,Nash,Andorra
+4,Gregory,Byrd,Tunisia
+4,Gregory,Byrd,Indonesia
+4,Gregory,Byrd,Cocos (Keeling) Islands
+5,Stephanie,Sanchez,Azerbaijan
+5,Stephanie,Sanchez,Montserrat
+5,Stephanie,Sanchez,Belarus
+6,Michael,Hutchinson,Micronesia
+6,Michael,Hutchinson,Australia
+6,Michael,Hutchinson,Ireland
+7,Shelly,Garcia,French Guiana
+7,Shelly,Garcia,Ghana
+7,Shelly,Garcia,Turkmenistan
+8,Alyssa,Howard,Saint Martin
+8,Alyssa,Howard,Argentina
+8,Alyssa,Howard,Maldives
+9,Mariah,Oliver,Italy
+9,Mariah,Oliver,Palau
+9,Mariah,Oliver,Nicaragua
+10,Darryl,Martin,Saint Helena
+10,Darryl,Martin,China
+10,Darryl,Martin,Poland
+11,Thomas,Garcia,Marshall Islands
+11,Thomas,Garcia,Zambia
+11,Thomas,Garcia,Falkland Islands (Malvinas)
+12,Monica,Young,Bahrain
+12,Monica,Young,Monaco
+12,Monica,Young,Uzbekistan
+13,Colin,Berry,Spain
+13,Colin,Berry,Papua New Guinea
+13,Colin,Berry,France
+14,Leah,Miller,United Arab Emirates
+14,Leah,Miller,Saudi Arabia
+14,Leah,Miller,Namibia
+15,Jamie,Lambert,Isle of Man
+15,Jamie,Lambert,Western Sahara
+15,Jamie,Lambert,Cambodia
+16,Vickie,Taylor,Portugal
+16,Vickie,Taylor,Cayman Islands
+16,Vickie,Taylor,Fiji
+17,Lisa,Best,Mayotte
+17,Lisa,Best,Solomon Islands
+17,Lisa,Best,Cuba
+18,Gregory,Palmer,Netherlands
+18,Gregory,Palmer,Luxembourg
+18,Gregory,Palmer,Vietnam
+19,Oscar,Wood,Puerto Rico
+19,Oscar,Wood,Suriname
+19,Oscar,Wood,Haiti
+20,Monica,Williams,Tanzania
+20,Monica,Williams,Israel
+20,Monica,Williams,Estonia
+21,Scott,Williams,Uganda
+21,Scott,Williams,Jamaica
+21,Scott,Williams,Moldova
+22,Michael,Arnold,Guadeloupe
+22,Michael,Arnold,Greenland
+22,Michael,Arnold,Bermuda
+23,David,Schultz,Guinea-Bissau
+23,David,Schultz,Croatia
+23,David,Schultz,Cote d'Ivoire
+24,Shelby,Buchanan,United States of America
+24,Shelby,Buchanan,Sao Tome and Principe
+24,Shelby,Buchanan,Iceland
+25,Daniel,Oliver,Thailand
+25,Daniel,Oliver,Germany
+25,Daniel,Oliver,Nauru
+26,Michael,Wallace,Latvia
+26,Michael,Wallace,Finland
+26,Michael,Wallace,Netherlands Antilles
+27,Frederick,Williams,Tajikistan
+27,Frederick,Williams,Anguilla
+27,Frederick,Williams,Kyrgyz Republic
+28,Tammy,Wilcox,Czech Republic
+28,Tammy,Wilcox,Norway
+28,Tammy,Wilcox,Northern Mariana Islands
+29,Brenda,Dickerson,Comoros
+29,Brenda,Dickerson,Serbia
+29,Brenda,Dickerson,Honduras
+30,Crystal,Ayers,Morocco
+30,Crystal,Ayers,India
+30,Crystal,Ayers,Barbados
+31,Brenda,Parker,British Indian Ocean Territory (Chagos Archipelago)
+31,Brenda,Parker,Togo
+31,Brenda,Parker,South Africa
+32,Tracy,Soto,Aruba
+32,Tracy,Soto,Mauritania
+32,Tracy,Soto,Georgia
+33,Laura,Brooks,Greece
+33,Laura,Brooks,Albania
+33,Laura,Brooks,Brazil
+34,Dominic,Rhodes,Lithuania
+34,Dominic,Rhodes,Nigeria
+34,Dominic,Rhodes,Kenya
+35,Jenny,Obrien,Belize
+35,Jenny,Obrien,Nepal
+35,Jenny,Obrien,Cyprus
+36,Joseph,Smith,Liberia
+36,Joseph,Smith,Seychelles
+36,Joseph,Smith,Lesotho
+37,Samuel,Pollard,Guatemala
+37,Samuel,Pollard,Cape Verde
+37,Samuel,Pollard,Singapore
+38,Stephanie,Peck,Costa Rica
+38,Stephanie,Peck,Malawi
+38,Stephanie,Peck,Belgium
+39,Jennifer,Anderson,Malaysia
+39,Jennifer,Anderson,Lebanon
+39,Jennifer,Anderson,Dominica
+40,Michelle,Williams,Yemen
+40,Michelle,Williams,United States Minor Outlying Islands
+40,Michelle,Williams,Slovenia
+41,Brian,White,Palestinian Territory
+41,Brian,White,Austria
+41,Brian,White,Sudan
+42,Cheryl,Martinez,Gabon
+42,Cheryl,Martinez,Chad
+42,Cheryl,Martinez,Saint Pierre and Miquelon
+43,Melissa,Miller,Mauritius
+43,Melissa,Miller,Guinea
+43,Melissa,Miller,Turkey
+44,Anna,Gregory,Pakistan
+44,Anna,Gregory,El Salvador
+45,Daniel,Wilcox,Mexico
+45,Daniel,Wilcox,Heard Island and McDonald Islands
+46,Christy,Serrano,Benin
+46,Christy,Serrano,Hungary
+47,Brad,Knight,Macao
+47,Brad,Knight,Romania
+48,Sarah,Gonzales,Turks and Caicos Islands
+48,Sarah,Gonzales,Saint Lucia
+49,Monica,Mathews,Iraq
+49,Monica,Mathews,Colombia
+50,Kendra,Foster,Ecuador
+50,Kendra,Foster,Angola
+51,Jessica,Craig,Myanmar
+51,Jessica,Craig,Bouvet Island (Bouvetoya)
+52,Dana,Smith,Svalbard & Jan Mayen Islands
+52,Dana,Smith,Reunion
+53,Matthew,Flores,French Polynesia
+53,Matthew,Flores,Jordan
+54,Christopher,Daugherty,Samoa
+54,Christopher,Daugherty,Swaziland
+55,Jake,Bush,San Marino
+55,Jake,Bush,Zimbabwe
+56,Donald,Walters,Botswana
+56,Donald,Walters,Timor-Leste
+57,Debra,Martin,Congo
+57,Debra,Martin,Bangladesh
+58,David,Campbell,Bulgaria
+58,David,Campbell,United Kingdom
+59,Rachel,Ray,Trinidad and Tobago
+59,Rachel,Ray,Jersey
+60,Kathleen,Gould,Malta
+60,Kathleen,Gould,Korea
+61,Alexander,Daniel,Peru
+61,Alexander,Daniel,Chile
+62,Brandy,Sanchez,Canada
+62,Brandy,Sanchez,Taiwan
+63,Curtis,Collins,Mozambique
+63,Curtis,Collins,Niger
+64,Michael,Torres,Japan
+64,Michael,Torres,Gambia
+65,Edward,Pacheco,Bolivia
+65,Edward,Pacheco,Bosnia and Herzegovina
+66,Eric,Jones,Ukraine
+66,Eric,Jones,Kiribati
+67,Molly,Gonzalez,Montenegro
+67,Molly,Gonzalez,Bhutan
+68,Christopher,Ford,New Zealand
+68,Christopher,Ford,Holy See (Vatican City State)
+69,Kelly,Hunter,Eritrea
+69,Kelly,Hunter,Guyana
+70,Gina,Higgins,Tonga
+70,Gina,Higgins,Denmark
+71,James,Baker,American Samoa
+71,James,Baker,Uruguay
+72,Steve,Todd,Mongolia
+72,Steve,Todd,Burkina Faso
+73,Joshua,Simpson,Tokelau
+73,Joshua,Simpson,Saint Kitts and Nevis
+74,William,Blake,Pitcairn Islands
+74,William,Blake,North Macedonia
+75,Justin,Young,Saint Vincent and the Grenadines
+75,Justin,Young,Ethiopia
+76,Heidi,Wolfe,Dominican Republic
+76,Heidi,Wolfe,Sierra Leone
+77,Francisco,Moody,Sri Lanka
+77,Francisco,Moody,Equatorial Guinea
+78,Michael,Lynch,United States Virgin Islands
+78,Michael,Lynch,Martinique
+79,Tina,Valenzuela,Sweden
+79,Tina,Valenzuela,Afghanistan
+80,Lisa,Conley,Niue
+80,Lisa,Conley,South Georgia and the South Sandwich Islands
+81,Ariel,Caldwell,Lao People's Democratic Republic
+81,Ariel,Caldwell,Cook Islands
+82,Paul,Nguyen,Norfolk Island
+82,Paul,Nguyen,Mali
+83,Jon,Johnston,Algeria
+83,Jon,Johnston,Iran
+84,Jonathan,Roberts,Brunei Darussalam
+84,Jonathan,Roberts,Tuvalu
+85,James,Edwards,Syrian Arab Republic
+85,James,Edwards,Madagascar
+86,Joshua,Deleon,Switzerland
+86,Joshua,Deleon,Saint Barthelemy
+87,Felicia,Medina,Russian Federation
+87,Felicia,Medina,Somalia
+88,John,Austin,Libyan Arab Jamahiriya
+88,John,Austin,Venezuela
+89,Daniel,Peterson,Slovakia (Slovak Republic)
+89,Daniel,Peterson,Antigua and Barbuda
+90,Sarah,Gonzalez,Hong Kong
+90,Sarah,Gonzalez,Burundi
+91,Ryan,Baker,Gibraltar
+91,Ryan,Baker,Rwanda
+92,Sheila,Mills,Senegal
+92,Sheila,Mills,British Virgin Islands
+93,Paul,Terry,Djibouti
+93,Paul,Terry,Kazakhstan
+94,Michael,Vasquez,Antarctica (the territory South of 60 deg S)
+94,Michael,Vasquez,Guernsey
+95,Gina,Sims,Paraguay
+95,Gina,Sims,Central African Republic
+96,Brandon,Vargas,Liechtenstein
+96,Brandon,Vargas,Faroe Islands
+97,Brianna,Smith,Cameroon
+97,Brianna,Smith,Kuwait
+98,Jasmine,Huffman,French Southern Territories
+98,Jasmine,Huffman,Vanuatu
+99,Christina,Douglas,Oman
+99,Christina,Douglas,Egypt
+100,John,Dunn,Philippines
+100,John,Dunn,Wallis and Futuna

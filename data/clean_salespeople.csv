@@ -1,0 +1,101 @@
+salesperson_id,first_name,last_name,email,territories,hire_date
+1,Erica,Alvarado,scottrichardson@example.com,"New Caledonia, Bahamas, Guam",2020-09-01
+2,Alexander,Liu,leemelinda@example.org,"Panama, Grenada, Christmas Island",2023-03-02
+3,Jeffery,Nash,lisajenkins@example.org,"Qatar, Armenia, Andorra",2016-10-20
+4,Gregory,Byrd,tonya95@example.net,"Tunisia, Indonesia, Cocos (Keeling) Islands",2019-12-23
+5,Stephanie,Sanchez,stephanieevans@example.org,"Azerbaijan, Montserrat, Belarus",2021-11-27
+6,Michael,Hutchinson,cguzman@example.com,"Micronesia, Australia, Ireland",2018-03-18
+7,Shelly,Garcia,baldwinrobert@example.org,"French Guiana, Ghana, Turkmenistan",2018-08-30
+8,Alyssa,Howard,janet07@example.com,"Saint Martin, Argentina, Maldives",2025-05-27
+9,Mariah,Oliver,randyjacobs@example.org,"Italy, Palau, Nicaragua",2025-07-13
+10,Darryl,Martin,kaufmandavid@example.net,"Saint Helena, China, Poland",2017-10-31
+11,Thomas,Garcia,mmartinez@example.com,"Marshall Islands, Zambia, Falkland Islands (Malvinas)",2022-12-04
+12,Monica,Young,williamsmary@example.net,"Bahrain, Monaco, Uzbekistan",2023-03-27
+13,Colin,Berry,nicoleramirez@example.com,"Spain, Papua New Guinea, France",2023-07-08
+14,Leah,Miller,jacquelinewilson@example.net,"United Arab Emirates, Saudi Arabia, Namibia",2017-03-19
+15,Jamie,Lambert,heatheredwards@example.org,"Isle of Man, Western Sahara, Cambodia",2017-04-13
+16,Vickie,Taylor,mariasmith@example.org,"Portugal, Cayman Islands, Fiji",2024-12-23
+17,Lisa,Best,munozkurt@example.com,"Mayotte, Solomon Islands, Cuba",2023-04-21
+18,Gregory,Palmer,charleswilliams@example.net,"Netherlands, Luxembourg, Vietnam",2023-06-12
+19,Oscar,Wood,traviscox@example.com,"Puerto Rico, Suriname, Haiti",2023-06-11
+20,Monica,Williams,sotosuzanne@example.net,"Tanzania, Israel, Estonia",2024-04-19
+21,Scott,Williams,benjamin93@example.net,"Uganda, Jamaica, Moldova",2019-04-18
+22,Michael,Arnold,kramirez@example.com,"Guadeloupe, Greenland, Bermuda",2021-12-16
+23,David,Schultz,gparks@example.com,"Guinea-Bissau, Croatia, Cote d'Ivoire",2015-12-30
+24,Shelby,Buchanan,welchsandra@example.org,"United States of America, Sao Tome and Principe, Iceland",2021-12-26
+25,Daniel,Oliver,andrewjones@example.org,"Thailand, Germany, Nauru",2016-09-08
+26,Michael,Wallace,fspears@example.net,"Latvia, Finland, Netherlands Antilles",2025-10-09
+27,Frederick,Williams,stevenlopez@example.org,"Tajikistan, Anguilla, Kyrgyz Republic",2022-11-17
+28,Tammy,Wilcox,claudia71@example.com,"Czech Republic, Norway, Northern Mariana Islands",2019-06-22
+29,Brenda,Dickerson,karen17@example.com,"Comoros, Serbia, Honduras",2023-06-04
+30,Crystal,Ayers,sean23@example.com,"Morocco, India, Barbados",2024-04-05
+31,Brenda,Parker,newtonkayla@example.net,"British Indian Ocean Territory (Chagos Archipelago), Togo, South Africa",2020-12-18
+32,Tracy,Soto,haynesvincent@example.net,"Aruba, Mauritania, Georgia",2021-08-03
+33,Laura,Brooks,brianna10@example.com,"Greece, Albania, Brazil",2024-05-06
+34,Dominic,Rhodes,tommy30@example.org,"Lithuania, Nigeria, Kenya",2022-09-23
+35,Jenny,Obrien,laurenmedina@example.org,"Belize, Nepal, Cyprus",2018-09-29
+36,Joseph,Smith,pamela15@example.net,"Liberia, Seychelles, Lesotho",2024-06-17
+37,Samuel,Pollard,calebmoreno@example.org,"Guatemala, Cape Verde, Singapore",2024-08-23
+38,Stephanie,Peck,ulopez@example.com,"Costa Rica, Malawi, Belgium",2016-01-27
+39,Jennifer,Anderson,joannecabrera@example.net,"Malaysia, Lebanon, Dominica",2018-03-07
+40,Michelle,Williams,heidiponce@example.org,"Yemen, United States Minor Outlying Islands, Slovenia",2025-05-17
+41,Brian,White,stokescindy@example.net,"Palestinian Territory, Austria, Sudan",2016-02-15
+42,Cheryl,Martinez,rebecca96@example.com,"Gabon, Chad, Saint Pierre and Miquelon",2021-09-26
+43,Melissa,Miller,kevinyork@example.org,"Mauritius, Guinea, Turkey",2017-11-16
+44,Anna,Gregory,morgansamantha@example.net,"Pakistan, El Salvador",2016-02-29
+45,Daniel,Wilcox,markgrimes@example.net,"Mexico, Heard Island and McDonald Islands",2025-10-04
+46,Christy,Serrano,jamesstone@example.net,"Benin, Hungary",2015-12-07
+47,Brad,Knight,ashlee79@example.net,"Macao, Romania",2020-09-09
+48,Sarah,Gonzales,tleonard@example.com,"Turks and Caicos Islands, Saint Lucia",2019-12-17
+49,Monica,Mathews,larry10@example.net,"Iraq, Colombia",2020-09-02
+50,Kendra,Foster,cholloway@example.org,"Ecuador, Angola",2020-12-20
+51,Jessica,Craig,knightjoseph@example.org,"Myanmar, Bouvet Island (Bouvetoya)",2024-06-15
+52,Dana,Smith,joshua30@example.com,"Svalbard & Jan Mayen Islands, Reunion",2016-05-01
+53,Matthew,Flores,aharper@example.org,"French Polynesia, Jordan",2024-09-28
+54,Christopher,Daugherty,amyrobinson@example.net,"Samoa, Swaziland",2022-07-20
+55,Jake,Bush,ohall@example.com,"San Marino, Zimbabwe",2022-10-19
+56,Donald,Walters,vperry@example.net,"Botswana, Timor-Leste",2019-12-16
+57,Debra,Martin,kjackson@example.com,"Congo, Bangladesh",2021-11-28
+58,David,Campbell,jamie97@example.net,"Bulgaria, United Kingdom",2025-07-02
+59,Rachel,Ray,savannah42@example.net,"Trinidad and Tobago, Jersey",2024-12-31
+60,Kathleen,Gould,adamjackson@example.net,"Malta, Korea",2017-10-13
+61,Alexander,Daniel,heather23@example.net,"Peru, Chile",2017-01-31
+62,Brandy,Sanchez,xpratt@example.org,"Canada, Taiwan",2016-12-24
+63,Curtis,Collins,allison58@example.net,"Mozambique, Niger",2019-10-28
+64,Michael,Torres,wmedina@example.com,"Japan, Gambia",2018-09-11
+65,Edward,Pacheco,zacharyparrish@example.com,"Bolivia, Bosnia and Herzegovina",2017-11-09
+66,Eric,Jones,colemankathleen@example.org,"Ukraine, Kiribati",2022-11-30
+67,Molly,Gonzalez,anewton@example.com,"Montenegro, Bhutan",2024-08-23
+68,Christopher,Ford,vlindsey@example.org,"New Zealand, Holy See (Vatican City State)",2018-08-19
+69,Kelly,Hunter,twiley@example.net,"Eritrea, Guyana",2021-07-02
+70,Gina,Higgins,vjones@example.org,"Tonga, Denmark",2021-11-01
+71,James,Baker,garciatonya@example.net,"American Samoa, Uruguay",2023-07-10
+72,Steve,Todd,isabella22@example.net,"Mongolia, Burkina Faso",2016-05-02
+73,Joshua,Simpson,mccarthykristy@example.org,"Tokelau, Saint Kitts and Nevis",2020-02-08
+74,William,Blake,tonycarpenter@example.org,"Pitcairn Islands, North Macedonia",2019-08-08
+75,Justin,Young,joanna87@example.com,"Saint Vincent and the Grenadines, Ethiopia",2019-10-19
+76,Heidi,Wolfe,allenmatthew@example.net,"Dominican Republic, Sierra Leone",2022-05-11
+77,Francisco,Moody,leebrenda@example.net,"Sri Lanka, Equatorial Guinea",2022-03-11
+78,Michael,Lynch,jessica50@example.net,"United States Virgin Islands, Martinique",2022-06-18
+79,Tina,Valenzuela,brownsharon@example.com,"Sweden, Afghanistan",2019-01-24
+80,Lisa,Conley,meganferguson@example.org,"Niue, South Georgia and the South Sandwich Islands",2016-10-08
+81,Ariel,Caldwell,lori54@example.net,"Lao People's Democratic Republic, Cook Islands",2025-10-20
+82,Paul,Nguyen,mark25@example.net,"Norfolk Island, Mali",2019-04-27
+83,Jon,Johnston,barbara19@example.com,"Algeria, Iran",2019-05-18
+84,Jonathan,Roberts,mary30@example.net,"Brunei Darussalam, Tuvalu",2020-05-26
+85,James,Edwards,jamesjohnson@example.com,"Syrian Arab Republic, Madagascar",2017-08-23
+86,Joshua,Deleon,marmstrong@example.com,"Switzerland, Saint Barthelemy",2021-06-11
+87,Felicia,Medina,bautistajames@example.org,"Russian Federation, Somalia",2024-08-08
+88,John,Austin,hcruz@example.org,"Libyan Arab Jamahiriya, Venezuela",2020-12-27
+89,Daniel,Peterson,coreyflores@example.com,"Slovakia (Slovak Republic), Antigua and Barbuda",2017-01-15
+90,Sarah,Gonzalez,christopher34@example.com,"Hong Kong, Burundi",2019-01-18
+91,Ryan,Baker,melvin08@example.net,"Gibraltar, Rwanda",2018-03-12
+92,Sheila,Mills,brownmegan@example.com,"Senegal, British Virgin Islands",2016-09-11
+93,Paul,Terry,anthonydaniel@example.org,"Djibouti, Kazakhstan",2016-03-13
+94,Michael,Vasquez,qmullins@example.org,"Antarctica (the territory South of 60 deg S), Guernsey",2025-06-03
+95,Gina,Sims,rachelcollins@example.net,"Paraguay, Central African Republic",2023-04-10
+96,Brandon,Vargas,qreynolds@example.net,"Liechtenstein, Faroe Islands",2019-02-15
+97,Brianna,Smith,revans@example.org,"Cameroon, Kuwait",2019-01-26
+98,Jasmine,Huffman,donaldmoore@example.org,"French Southern Territories, Vanuatu",2025-02-01
+99,Christina,Douglas,davidwilliams@example.org,"Oman, Egypt",2023-04-02
+100,John,Dunn,jodi39@example.com,"Philippines, Wallis and Futuna",2021-07-08

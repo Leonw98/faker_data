@@ -1,0 +1,9 @@
+# Ignore virtual environment
+.venv/
+
+# Ignore SQL Server database files
+FakerDB_Data.mdf
+FakerDB_Log.ldf
+*.mdf
+*.ldf
+*.bak

@@ -1,0 +1,6 @@
+SELECT TOP (50) [CustomerID]
+      ,[Name]
+      ,[Email]
+      ,[Country]
+      ,[SignupDate]
+  FROM [FakerDB].[dbo].[customers_noisy]

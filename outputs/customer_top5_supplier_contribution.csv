@@ -1,0 +1,245 @@
+customer_name,supplier_name,revenue_from_supplier
+Adam Olson,Hines-Drake,£958.86
+Adam Olson,"Mullins, Guzman and Smith",£832.16
+Adam Olson,Bowman-Herrera,£753.94
+Adam Olson,"Hernandez, Krueger and Stanton","£7,471.92"
+Adam Olson,Rodriguez and Sons,£641.90
+Adam Olson,Rowland-Barrera,"£6,764.95"
+Adam Olson,Clayton Group,"£6,391.72"
+Adam Olson,"Shannon, Mccoy and Smith",£546.21
+Adam Olson,Torres-Murphy,£521.00
+Adam Olson,Watts-Mckinney,"£5,890.58"
+Adam Olson,Wood Ltd,"£5,530.36"
+Adam Olson,"Baker, Duncan and Goodwin","£5,124.89"
+Adam Olson,Horton and Sons,£458.15
+Adam Olson,Andrews-Gibson,£434.51
+Adam Olson,"Martin, White and Warren","£4,349.00"
+Adam Olson,Morales-Snyder,"£4,227.79"
+Adam Olson,Richardson-Keller,"£4,014.75"
+Adam Olson,French Ltd,£397.81
+Adam Olson,Lowery and Sons,£319.32
+Adam Olson,"Hoffman, Rosales and Cummings","£3,676.08"
+Adam Olson,Jordan Inc,"£3,513.25"
+Adam Olson,Lewis-Perez,"£3,415.16"
+Adam Olson,Smith-Fletcher,"£3,238.90"
+Adam Olson,Hudson-Green,"£3,174.30"
+Adam Olson,Ward-Davidson,£270.34
+Adam Olson,"Anderson, Mitchell and Miller","£2,598.80"
+Adam Olson,"Wilkinson, James and Riggs","£2,537.24"
+Adam Olson,Williams-Moore,"£2,516.31"
+Adam Olson,King-Gonzalez,"£2,259.30"
+Adam Olson,Frazier-Clark,"£2,154.25"
+Adam Olson,Allen-Douglas,"£2,148.90"
+Adam Olson,Miller and Sons,£160.05
+Adam Olson,"Williams, Rodriguez and White","£1,790.76"
+Adam Olson,Cooper-Jones,"£1,622.64"
+Adam Olson,"Holmes, Dawson and Park","£1,460.90"
+Adam Olson,Christian Inc,"£1,260.99"
+Adam Olson,"Paul, Scott and Rose","£1,165.46"
+Adam Olson,"Yu, Murphy and Gregory","£1,147.86"
+Adam Olson,Benson Inc,"£1,083.06"
+Adam Olson,Reyes-Smith,"£1,061.88"
+Adam Olson,Torres LLC,"£1,018.10"
+Adam Olson,Phillips Ltd,"£1,013.22"
+Amanda Maxwell,Escobar-Munoz,£969.00
+Amanda Maxwell,Durham-Escobar,£954.70
+Amanda Maxwell,"Middleton, Thomas and Gregory",£937.84
+Amanda Maxwell,Barrett-Nichols,£904.05
+Amanda Maxwell,"Paul, Scott and Rose",£882.56
+Amanda Maxwell,Patterson-Rodriguez,£87.12
+Amanda Maxwell,"Garza, Serrano and Randall",£863.31
+Amanda Maxwell,Williams-Moore,£818.58
+Amanda Maxwell,"Martin, White and Warren","£8,396.96"
+Amanda Maxwell,Harris-Bailey,"£8,077.86"
+Amanda Maxwell,Benson Inc,£798.58
+Amanda Maxwell,Little Inc,£661.60
+Amanda Maxwell,Marsh and Sons,£660.45
+Amanda Maxwell,Smith-Fletcher,£59.44
+Amanda Maxwell,Clayton Group,£557.82
+Amanda Maxwell,"Robinson, Burns and Howard",£481.51
+Amanda Maxwell,"Baker, Duncan and Goodwin",£480.60
+Amanda Maxwell,Farrell and Sons,£465.76
+Amanda Maxwell,Torres-Murphy,£425.20
+Amanda Maxwell,Johnson and Sons,£414.19
+Amanda Maxwell,Jordan Inc,"£4,581.70"
+Amanda Maxwell,"Wilkinson, James and Riggs","£4,495.05"
+Amanda Maxwell,Lowery and Sons,"£4,342.03"
+Amanda Maxwell,Hart Inc,"£4,253.31"
+Amanda Maxwell,Gonzales PLC,"£4,086.09"
+Amanda Maxwell,French Ltd,£397.98
+Amanda Maxwell,Thompson-Green,"£3,569.22"
+Amanda Maxwell,Stevens-Richardson,£202.28
+Amanda Maxwell,Mercado-Carney,"£2,967.30"
+Amanda Maxwell,Bowman-Herrera,"£2,835.22"
+Amanda Maxwell,Allen-Douglas,"£2,826.52"
+Amanda Maxwell,Foster Group,"£2,672.99"
+Amanda Maxwell,Cain and Sons,"£2,610.12"
+Amanda Maxwell,"Washington, Wood and Brown","£2,406.56"
+Amanda Maxwell,"Romero, Clark and Green","£2,347.44"
+Amanda Maxwell,"Hoffman, Rosales and Cummings","£2,259.44"
+Amanda Maxwell,Bryant and Sons,"£2,088.96"
+Amanda Maxwell,"Guzman, Thomas and Blankenship",£133.29
+Amanda Maxwell,Hunt Ltd,£113.05
+Amanda Maxwell,Cooper-Jones,"£1,823.46"
+Amanda Maxwell,Henry Inc,"£1,821.48"
+Amanda Maxwell,Miller and Sons,"£1,743.56"
+Amanda Maxwell,Watts-Mckinney,"£1,684.36"
+Amanda Maxwell,Andrews-Gibson,"£1,469.72"
+Amanda Maxwell,Ortiz-Webster,"£1,451.64"
+Amanda Maxwell,"Carson, Fernandez and Haynes","£1,445.45"
+Amanda Maxwell,Little PLC,"£1,445.44"
+Amanda Maxwell,Rodriguez and Sons,"£1,415.12"
+Amanda Maxwell,Nelson-Jordan,"£1,399.44"
+Amanda Maxwell,"Chung, Shaw and Callahan","£1,392.56"
+Amanda Maxwell,Lewis-Perez,"£1,254.18"
+Amanda Maxwell,"Shannon, Mccoy and Smith","£1,247.88"
+Amanda Maxwell,Rowe Inc,"£1,141.56"
+Amanda Maxwell,"Jenkins, Clark and Rodriguez","£1,091.52"
+Amanda Maxwell,Richardson-Keller,"£1,074.81"
+Hailey Fernandez,Little Inc,£909.30
+Hailey Fernandez,"Paul, Scott and Rose",£90.48
+Hailey Fernandez,"Middleton, Thomas and Gregory",£808.70
+Hailey Fernandez,"Baker, Duncan and Goodwin","£7,890.15"
+Hailey Fernandez,Thompson-Green,"£7,048.95"
+Hailey Fernandez,Stevens-Richardson,£688.71
+Hailey Fernandez,"Morton, Brown and Smith",£624.04
+Hailey Fernandez,Escobar-Munoz,"£6,272.86"
+Hailey Fernandez,Smith-Fletcher,£569.18
+Hailey Fernandez,"Goodman, Murray and Wilkins",£561.24
+Hailey Fernandez,Mercado-Carney,£514.85
+Hailey Fernandez,Watts-Mckinney,"£5,753.50"
+Hailey Fernandez,"Peterson, Jones and Allen","£5,382.81"
+Hailey Fernandez,"Shannon, Mccoy and Smith","£5,338.98"
+Hailey Fernandez,"Carson, Fernandez and Haynes",£471.08
+Hailey Fernandez,"Wells, Lane and Cobb",£408.54
+Hailey Fernandez,Durham-Escobar,"£4,581.22"
+Hailey Fernandez,Cooper-Jones,"£4,457.16"
+Hailey Fernandez,Wright-Carson,"£4,057.22"
+Hailey Fernandez,Rodriguez and Sons,£309.25
+Hailey Fernandez,"Yu, Murphy and Gregory","£3,804.70"
+Hailey Fernandez,Estes Ltd,"£3,668.05"
+Hailey Fernandez,Brown Ltd,£226.06
+Hailey Fernandez,Hines-Drake,"£2,968.89"
+Hailey Fernandez,"Nelson, Navarro and Jimenez","£2,802.65"
+Hailey Fernandez,"Martin, White and Warren","£2,215.99"
+Hailey Fernandez,Gonzales PLC,"£2,184.93"
+Hailey Fernandez,Jordan Inc,"£2,139.39"
+Hailey Fernandez,Allen-Douglas,"£1,932.80"
+Hailey Fernandez,"Anderson, Mitchell and Miller","£1,914.00"
+Hailey Fernandez,Castillo-Clark,"£1,863.75"
+Hailey Fernandez,Barrett-Nichols,"£1,668.25"
+Hailey Fernandez,Lowery and Sons,"£1,662.84"
+Hailey Fernandez,"Garza, Serrano and Randall","£1,661.94"
+Hailey Fernandez,Price-Decker,"£1,644.48"
+Hailey Fernandez,"Hoffman, Rosales and Cummings","£1,629.30"
+Hailey Fernandez,Henderson and Sons,"£1,559.52"
+Hailey Fernandez,Torres LLC,"£1,542.64"
+Hailey Fernandez,Rodriguez-Brown,"£1,376.30"
+Hailey Fernandez,Lewis-Perez,"£1,286.43"
+Hailey Fernandez,Williams-Moore,"£1,280.48"
+Hailey Fernandez,Ortiz-Webster,"£1,166.50"
+Hailey Fernandez,Hunt Ltd,"£1,053.05"
+Raymond Greer,Rodriguez-Brown,£927.12
+Raymond Greer,Nelson-Jordan,£869.84
+Raymond Greer,Henderson and Sons,£708.85
+Raymond Greer,Farrell and Sons,"£7,475.99"
+Raymond Greer,Lewis-Perez,"£7,202.47"
+Raymond Greer,Gonzales PLC,£673.66
+Raymond Greer,"Middleton, Thomas and Gregory",£649.94
+Raymond Greer,Wright-Carson,£643.00
+Raymond Greer,"Baker, Duncan and Goodwin",£557.60
+Raymond Greer,Cain and Sons,£532.92
+Raymond Greer,"Fields, Morales and Sullivan","£5,209.44"
+Raymond Greer,Benson Inc,"£5,167.42"
+Raymond Greer,"Paul, Scott and Rose",£454.62
+Raymond Greer,Holden-Crane,£439.84
+Raymond Greer,Torres-Murphy,"£4,102.42"
+Raymond Greer,Williams-Moore,"£4,093.88"
+Raymond Greer,"Yu, Murphy and Gregory","£4,027.09"
+Raymond Greer,Thompson-Green,"£3,849.75"
+Raymond Greer,Smith-Fletcher,"£3,683.40"
+Raymond Greer,Harris-Bailey,"£3,339.52"
+Raymond Greer,"Morton, Brown and Smith","£3,128.24"
+Raymond Greer,Durham-Escobar,"£3,041.55"
+Raymond Greer,Andrews-Gibson,£206.90
+Raymond Greer,"Hoffman, Rosales and Cummings","£2,824.32"
+Raymond Greer,Castillo-Clark,"£2,811.45"
+Raymond Greer,"Jenkins, Clark and Rodriguez","£2,720.52"
+Raymond Greer,Foster Group,"£2,464.24"
+Raymond Greer,Clayton Group,"£2,242.08"
+Raymond Greer,Rodriguez and Sons,"£2,227.10"
+Raymond Greer,Rowland-Barrera,£171.93
+Raymond Greer,Marsh and Sons,£161.72
+Raymond Greer,Little Inc,£132.73
+Raymond Greer,"Garza, Serrano and Randall",£114.18
+Raymond Greer,Hines-Drake,£110.46
+Raymond Greer,"Peterson, Jones and Allen","£1,877.52"
+Raymond Greer,Estes Ltd,"£1,821.05"
+Raymond Greer,"Williams, Rodriguez and White","£1,810.56"
+Raymond Greer,Rowe Inc,"£1,792.98"
+Raymond Greer,Horton and Sons,"£1,647.05"
+Raymond Greer,Watts-Mckinney,"£1,571.40"
+Raymond Greer,"Wells, Lane and Cobb","£1,512.09"
+Raymond Greer,Bryant and Sons,"£1,437.09"
+Raymond Greer,Richardson-Keller,"£1,422.80"
+Raymond Greer,Cooper-Jones,"£1,396.20"
+Raymond Greer,Miller and Sons,"£1,259.92"
+Raymond Greer,"Hill, Adkins and Wood","£1,146.30"
+Raymond Greer,Brown Ltd,"£1,144.26"
+Raymond Greer,"Washington, Wood and Brown","£1,063.80"
+Raymond Greer,Hunt Ltd,"£1,056.44"
+Raymond Greer,Little PLC,"£1,026.62"
+Tamara Hebert,Rodriguez-Brown,£981.72
+Tamara Hebert,Smith-Fletcher,£939.48
+Tamara Hebert,Henderson and Sons,£923.00
+Tamara Hebert,Rowland-Barrera,£891.64
+Tamara Hebert,Thompson-Green,£708.12
+Tamara Hebert,"Yu, Murphy and Gregory",£7.54
+Tamara Hebert,"Nelson, Navarro and Jimenez",£692.91
+Tamara Hebert,"Hoffman, Rosales and Cummings",£649.04
+Tamara Hebert,"Washington, Wood and Brown","£6,252.68"
+Tamara Hebert,Wright-Carson,£533.16
+Tamara Hebert,Watts-Mckinney,"£5,673.44"
+Tamara Hebert,Nelson-Jordan,"£5,116.56"
+Tamara Hebert,Torres LLC,£483.18
+Tamara Hebert,Cooper-Jones,£415.44
+Tamara Hebert,Hunt Ltd,"£4,962.20"
+Tamara Hebert,Hart Inc,"£4,058.95"
+Tamara Hebert,"Paul, Scott and Rose","£3,458.50"
+Tamara Hebert,Little Inc,"£3,110.58"
+Tamara Hebert,Barrett-Nichols,"£3,091.20"
+Tamara Hebert,"Hernandez, Krueger and Stanton",£27.90
+Tamara Hebert,Williams-Moore,£267.90
+Tamara Hebert,"Guzman, Thomas and Blankenship",£25.81
+Tamara Hebert,"Wilkinson, James and Riggs","£2,970.77"
+Tamara Hebert,Frazier-Clark,"£2,961.70"
+Tamara Hebert,"Garza, Serrano and Randall","£2,876.88"
+Tamara Hebert,Wood Ltd,"£2,829.58"
+Tamara Hebert,"Nash, Wilson and Hicks","£2,811.10"
+Tamara Hebert,Gonzales PLC,"£2,761.69"
+Tamara Hebert,"Shannon, Mccoy and Smith","£2,569.74"
+Tamara Hebert,"Baker, Duncan and Goodwin","£2,545.76"
+Tamara Hebert,Andrews-Gibson,"£2,504.32"
+Tamara Hebert,Morales-Snyder,"£2,499.61"
+Tamara Hebert,Rodriguez and Sons,"£2,492.25"
+Tamara Hebert,"Hill, Adkins and Wood","£2,362.72"
+Tamara Hebert,Allen-Douglas,"£2,248.70"
+Tamara Hebert,"Holmes, Dawson and Park","£2,202.02"
+Tamara Hebert,Durham-Escobar,£166.40
+Tamara Hebert,Harris-Bailey,£157.25
+Tamara Hebert,Little PLC,£152.75
+Tamara Hebert,"Santana, Romero and Moreno",£145.28
+Tamara Hebert,Bowman-Herrera,£143.04
+Tamara Hebert,"Williams, Rodriguez and White","£1,824.00"
+Tamara Hebert,Jackson-Silva,"£1,772.08"
+Tamara Hebert,"Romero, Clark and Green","£1,756.98"
+Tamara Hebert,"Chung, Shaw and Callahan","£1,594.52"
+Tamara Hebert,French Ltd,"£1,518.00"
+Tamara Hebert,"Wells, Lane and Cobb","£1,478.55"
+Tamara Hebert,"Goodman, Murray and Wilkins","£1,478.34"
+Tamara Hebert,Cain and Sons,"£1,439.49"
+Tamara Hebert,Bryant and Sons,"£1,405.92"
+Tamara Hebert,"Smith, Fisher and Hunt","£1,394.99"
+Tamara Hebert,"Martin, White and Warren","£1,314.03"
+Tamara Hebert,"Morton, Brown and Smith","£1,146.69"
+Tamara Hebert,"Jenkins, Clark and Rodriguez","£1,146.50"
